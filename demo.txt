@@ -1,0 +1,24 @@
+From: qa_manager@abcformulations.com
+To: complaints@apimanufacturer.com
+Subject: Non-Conformance Report – Metformin HCl API – Batch MFH260712A
+
+Dear QA Department,
+
+This letter serves as a formal non-conformance notification concerning a quality deviation
+identified in our recently received consignment of Metformin Hydrochloride API (IP/BP grade),
+Batch No: MFH260712A, sourced from your manufacturing facility.
+
+During our incoming goods inspection conducted on 24th July 2026, our QC team identified
+visible foreign matter contamination (black particulate matter) distributed across
+approximately 50 kg of API material contained in 2 HDPE drums. The material was
+manufactured in July 2026; no expiry date was provided on the Certificate of Analysis (CoA).
+The originating site has been identified as your manufacturing facility.
+
+All affected material (50 kg across 2 HDPE drums) has been placed under quarantine
+pending your investigation and corrective action plan. We request your deviation report,
+root cause analysis, and corrective/preventive action (CAPA) plan within 5 business days.
+
+Best regards,
+Ms. Priya Nair
+QA Manager, ABC Formulations Ltd.
+Contact: qa_manager@abcformulations.com | +91-80-2345-6789

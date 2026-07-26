@@ -1,0 +1,89 @@
+================================================================================
+AIVOA QMS — MOCK DEMO COMPLAINT PROMPTS
+Paste these directly into the AIVOA Copilot chat for live demo.
+================================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DEMO PROMPT 1 — FDF (Finished Dosage Form) · Amoxicillin Capsules
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+From: pharmacy_head@apollohealthcare.com
+To: qms@pharmalab.com
+Subject: URGENT: Complaint – Discolored Amoxicillin Capsules – Batch AMX240602
+
+Dear QMS Team,
+
+We at Apollo Pharmacy are writing to formally raise a product quality complaint regarding
+a recent shipment of Amoxicillin Capsules 500 mg (Batch No: AMX240602) that we received
+last week. The capsules were manufactured in March 2026 with an expiry date of February 2028.
+
+Upon routine inspection conducted by our pharmacist, severe discoloration (dark brown
+patches extending across the capsule shell) was observed on approximately 12 capsules from
+a single 60-count HDPE bottle. The affected primary packaging material was a 60-count HDPE
+bottle. The quality deviation appears isolated to this specific batch originating from
+your Manufacturing site.
+
+We request an immediate investigation and arrangements for a full replacement of the
+affected stock.
+
+Regards,
+Mr. Rajesh Sharma
+Head of Pharmacy, Apollo Pharmacy – Mumbai
+Contact: +91-22-4567-8901
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DEMO EDIT FOLLOW-UP (after Prompt 1 is logged):
+Send this as a second chat message to test edit_complaint_tool
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ah sorry, I made a mistake — the batch number is actually BMX240602, not AMX240602,
+and the affected quantity is 48 capsules, not 12. Please correct the form.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DEMO PROMPT 2 — API (Active Pharmaceutical Ingredient / Bulk Drug Substance)
+     Metformin Hydrochloride — Foreign Matter Contamination
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+From: qa_manager@abcformulations.com
+To: complaints@apimanufacturer.com
+Subject: Non-Conformance Report – Metformin HCl API – Batch MFH260712A
+
+Dear QA Department,
+
+This letter serves as a formal non-conformance notification concerning a quality deviation
+identified in our recently received consignment of Metformin Hydrochloride API (IP/BP grade),
+Batch No: MFH260712A, sourced from your manufacturing facility.
+
+During our incoming goods inspection conducted on 24th July 2026, our QC team identified
+visible foreign matter contamination (black particulate matter) distributed across
+approximately 50 kg of API material contained in 2 HDPE drums. The material was
+manufactured in July 2026; no expiry date was provided on the Certificate of Analysis (CoA).
+The originating site has been identified as your manufacturing facility.
+
+All affected material (50 kg across 2 HDPE drums) has been placed under quarantine
+pending your investigation and corrective action plan. We request your deviation report,
+root cause analysis, and corrective/preventive action (CAPA) plan within 5 business days.
+
+Best regards,
+Ms. Priya Nair
+QA Manager, ABC Formulations Ltd.
+Contact: qa_manager@abcformulations.com | +91-80-2345-6789
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DEMO EDIT FOLLOW-UP (after Prompt 2 is logged):
+Send this as a second chat message to test edit_complaint_tool
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Please update the batch number to CHG260712A and correct the originating site to
+Third-Party CMO. Everything else stays the same.
+
+
+================================================================================
+DOCUMENT UPLOAD DEMO
+Save either prompt above as a .txt file and drag it into the upload zone.
+The extract_document_tool will fire and auto-populate the form.
+================================================================================

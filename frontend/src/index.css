@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Global Reset & Base ─────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Custom Scrollbar ────────────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* ── Field Update Flash Animation ────────────────────────────────────────────── */
+@keyframes fieldUpdate {
+  0%   { background-color: #EFF6FF; border-color: #93C5FD; box-shadow: 0 0 0 3px rgba(59,130,246,0.12); }
+  30%  { background-color: #DBEAFE; border-color: #3B82F6; box-shadow: 0 0 0 3px rgba(59,130,246,0.18); }
+  100% { background-color: #F8FAFC; border-color: #E2E8F0; box-shadow: none; }
+}
+
+.field-updated {
+  animation: fieldUpdate 1.6s ease-out forwards;
+}
+
+/* ── Slide Up Entry ──────────────────────────────────────────────────────────── */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+/* ── Typing Dots ─────────────────────────────────────────────────────────────── */
+@keyframes typingDot {
+  0%, 60%, 100% { opacity: 0.2; transform: translateY(0); }
+  30%           { opacity: 1;   transform: translateY(-4px); }
+}
+
+.typing-dot {
+  animation: typingDot 1.2s ease-in-out infinite;
+}
+.typing-dot:nth-child(2) { animation-delay: 0.2s; }
+.typing-dot:nth-child(3) { animation-delay: 0.4s; }
+
+/* ── Read-only input base styles ─────────────────────────────────────────────── */
+.qms-input {
+  @apply w-full rounded-lg border border-qms-border bg-slate-50 px-3 py-2.5 text-sm text-slate-700 outline-none cursor-default transition-all duration-300;
+}
+
+.qms-input::placeholder {
+  @apply text-slate-400 italic;
+  font-style: italic;
+}
+
+/* ── Gradient helpers ────────────────────────────────────────────────────────── */
+.copilot-gradient {
+  background: linear-gradient(135deg, #1e40af 0%, #3730a3 50%, #4f46e5 100%);
+}
+
+.copilot-gradient-subtle {
+  background: linear-gradient(135deg, #EFF6FF 0%, #EDE9FE 100%);
+}
