@@ -1,4 +1,8 @@
 # AIVOA — AI-Powered Customer Complaint Management System
+> **Assessment Submission for AIVOA**  
+> **Developed by:** [Your Name]  
+> **Stack:** React, FastAPI, LangGraph, Groq (Llama 3.3), PostgreSQL
+
 ### Pharmaceutical QMS Module · API & FDF Manufacturing
 
 A full-stack QMS application powered by LangGraph + Groq (`gemma2-9b-it`) that intelligently

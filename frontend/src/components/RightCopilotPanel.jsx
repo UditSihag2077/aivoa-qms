@@ -1,9 +1,9 @@
+import { FileText, Send, Upload, X, Zap } from 'lucide-react'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
-import { Send, Upload, FileText, X, Zap } from 'lucide-react'
 
-import ChatBubble, { TypingIndicator } from './ChatBubble'
 import { sendChatMessage, uploadDocument } from '../features/complaintSlice'
+import ChatBubble, { TypingIndicator } from './ChatBubble'
 
 const ACCEPTED_TYPES = ['.pdf', '.txt', '.eml', '.docx']
 const MAX_SIZE_MB = 10
