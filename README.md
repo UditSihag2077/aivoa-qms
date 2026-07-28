@@ -1,6 +1,6 @@
 # AIVOA — AI-Powered Customer Complaint Management System
 > **Assessment Submission for AIVOA**  
-> **Developed by:** [Your Name]  
+> **Developed by:** Udit Sihag  
 > **Stack:** React, FastAPI, LangGraph, Groq (Llama 3.3), PostgreSQL
 
 ### Pharmaceutical QMS Module · API & FDF Manufacturing
